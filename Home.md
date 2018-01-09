@@ -19,7 +19,10 @@
 4. If required, prepare recommendations for interim solutions to achieve document management requirements for applications running in OpenShift
 
 ## What is DMOD Producing?
-https://dmod.pathfinder.gov.bc.ca
+
+- A showcase application https://dmod.pathfinder.gov.bc.ca  
+- Tracking work through trello: https://trello.com/csnrdmod   
+- Github Repository: https://github.com/bcgov/csnr-dmod  
 
 ## Development Documentation
 
@@ -33,3 +36,16 @@ https://dmod.pathfinder.gov.bc.ca
 - Create a [[bearer authorisation]] to use when performing actions in DMS
 - [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation)
 - [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056097)
+
+## How can I collaborate with the team?  
+
+- [Slack Channel](https://devopspathfinder.slack.com/messages/C8PRV8CP7)  
+- [[Team Members]]
+
+## Information for Developers
+* GitHub Readme: [(README.md)](https://github.com/bcgov/csnr-dmod/blob/master/README.md)
+* [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack] (https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))  
+* [Specifications for Testing](https://github.com/bcgov/csnr-dmod/tree/master/specifications): Behaviour Driven Design  
+* [Application Health Check](http://dmod.gov.bc.ca/health/)  
+* Documentation for the [[DevOps Pipeline]] as implemented by the DMOD project  
+* [[Overview of Testing]]  
