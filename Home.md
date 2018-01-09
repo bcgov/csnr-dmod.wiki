@@ -2,13 +2,13 @@
 
 ## Vision:
 
-**For** *<Users>* Agile teams 
-**Who**: *<needs>*  need to understand how to utilize ISSS components from application deployed in the OpenShift Container Platform
-**The**: *<product>* Document Management Onboarding Demo (DMOD), as well as the potential creation of an OCP Microservice Template for using DMS and all related onboarding documentation for new agile teams,
-**Is a**: *<product category>* Showcase application and a source code repository
-**That**: *<product benefit. Reason to buy>* provides time savings, code resuse, and etablishes an architectural pattern that can be reused on any cloud based platform, as well as showcases all the features provided by the DMS API, and the WCC hosting of document repository
-**Unlike**: *<the current process where...>* each team has to figure it out themselves and often give up on trying to develop these challenging solutions
-**Our product**: *<differentiation or value proposition>* is putting in place a solution that can establish a recommended approach for any team endeavouring to use a software solution to solve their complex requirements for managing documents. 
+**For** *<Users>* Agile teams  
+**Who**: *<needs>*  need to understand how to utilize ISSS components from application deployed in the OpenShift Container Platform  
+**The**: *<product>* Document Management Onboarding Demo (DMOD), as well as the potential creation of an OCP Microservice Template for using DMS and all related onboarding documentation for new agile teams,  
+**Is a**: *<product category>* Showcase application and a source code repository  
+**That**: *<product benefit. Reason to buy>* provides time savings, code resuse, and etablishes an architectural pattern that can be reused on any cloud based platform, as well as showcases all the features provided by the DMS API, and the WCC hosting of document repository  
+**Unlike**: *<the current process where...>* each team has to figure it out themselves and often give up on trying to develop these challenging solutions  
+**Our product**: *<differentiation or value proposition>* is putting in place a solution that can establish a recommended approach for any team endeavouring to use a software solution to solve their complex requirements for managing documents.  
 
 ## Objectives
 
