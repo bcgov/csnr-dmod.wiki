@@ -1,8 +1,9 @@
-Welcome to the csnr-dmod wiki!
+# Document Management Onboarding Demo
 
-<Introductory Text>
+[[Overview]] of the Project
 
-- [[Overview]] of the Project
+# Development Documentation
+
 - Configuration of [[json file]]
      - Create two [[webade client ids]], one for the DMOD User Interface and one the DMOD DMS API
      - Create the [[Jenkins credentials]] which will be used to deploy the JSON configuration to WEBADE
