@@ -11,4 +11,5 @@ Welcome to the csnr-dmod wiki!
 - Utilising OAuth to [[get a user token]] from Siteminder/WebADE
 - Sending the User Token to the server side app to be utilised for [[granting roles and permissions]] in that browsing session
 - Create a [[bearer authorisation]] to use when performing actions in DMS
-- [DMS eService Profile](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation)
+- [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation)
+- [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056097)
