@@ -7,3 +7,5 @@ We found that by changing the email address for one of the accounts that the log
 It is unclear at this time why.
 
 Some differences between Stash and Github is that the github account enforces 2 factor authentication in order to connect to Openshift Console.
+
+Some difference in the accounts were that they had difference usernames, but the same email address
