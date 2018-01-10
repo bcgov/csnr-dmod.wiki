@@ -25,27 +25,27 @@
 - Github Repository: https://github.com/bcgov/csnr-dmod  
 
 ## Development Documentation
-
-- Configuration of [[json file]]
-     - Create two [[webade client ids]], one for the DMOD User Interface and one the DMOD DMS API
-     - Create the [[Jenkins credentials]] which will be used to deploy the JSON configuration to WEBADE
-- [[Setup Jenkins]] for application deployment <https://apps.nrs.gov.bc.ca/int/jenkins>
-- Setting up a [[location to store documents]] for WCC (Web Centre Content, by Oracle), used by DMS through the DMS API
-- Utilising OAuth to [[get a user token]] from Siteminder/WebADE
-- Sending the User Token to the server side app to be utilised for [[granting roles and permissions]] in that browsing session
-- Create a [[bearer authorisation]] to use when performing actions in DMS
-- [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation)
-- [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056097)
+- Simultaneous Use of [[Stash and Github]]  
+- Configuration of [[json file]]  
+     - Create two [[webade client ids]], one for the DMOD User Interface and one the DMOD DMS API  
+     - Create the [[Jenkins credentials]] which will be used to deploy the JSON configuration to WEBADE  
+- [[Setup Jenkins]] for application deployment <https://apps.nrs.gov.bc.ca/int/jenkins>   
+- Setting up a [[location to store documents]] for WCC (Web Centre Content, by Oracle), used by DMS through the DMS API  
+- Utilising OAuth to [[get a user token]] from Siteminder/WebADE  
+- Sending the User Token to the server side app to be utilised for [[granting roles and permissions]] in that browsing session  
+- Create a [[bearer authorisation]] to use when performing actions in DMS  
+- [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation)  
+- [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056097)  
 
 ## How can I collaborate with the team?  
 
 - [Slack Channel](https://devopspathfinder.slack.com/messages/C8PRV8CP7)  
-- [[Team Members]]
+- [[Team Members]]  
 
 ## Information for Developers
-* GitHub Readme: [(README.md)](https://github.com/bcgov/csnr-dmod/blob/master/README.md)
-* [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack] (https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))  
+* GitHub Readme: [(README.md)](https://github.com/bcgov/csnr-dmod/blob/master/README.md)  
+* [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack]  (https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))   
 * [Specifications for Testing](https://github.com/bcgov/csnr-dmod/tree/master/specifications): Behaviour Driven Design  
-* [Application Health Check](http://dmod.gov.bc.ca/health/)  
+* [Application Health Check](http://dmod.gov.bc.ca/health/)    
 * Documentation for the [[DevOps Pipeline]] as implemented by the DMOD project  
 * [[Overview of Testing]]  
