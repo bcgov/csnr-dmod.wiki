@@ -26,4 +26,8 @@ On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish f
 8. call on DMS to open the Authorisation Bear Token and confirm that DMOD has permission to make the request, then looks at the User Token and confirms that the user has the appropriate role for the request (or action) that was made, and that they have permission to access the document folder that they are requesting a file from
 9. configure the user interface to use the siteminder login method and retrieve the User Token
 
-From 2pm onward on Day 1 we began development of
+From 2pm onward on Day 1 we began development of the top three priorities, and by the end of day three we had completed the majority of the work and started on the rest.
+
+## Overview
+
+Openshift applications can successfully connect to WebADE and retrieve users' permissions. It is also possible to complete requests to API endpoints hosted in the WS02 API store for the Document Management System. Other ISSS components such as Client Services should also be possible.
