@@ -15,7 +15,7 @@ If we get a team together that has expert knowledge on the topic of WebADE and t
 ## Team Members
 
 Roles | Name | Contribution
---- | ---
+--- | --- | ---
 **Product Owner** | Matthew Hall | [Vision](https://github.com/bcgov/csnr-dmod/wiki), [Backlog](https://trello.com/b/AAAT5cEq/document-management-prototype), and [Project Documentation](https://github.com/bcgov/csnr-dmod/wiki)  
 **Scrum Master** | Ashley Dhillon | Definition of Done, Design Principle, Facilitation  
 **Agile Leader** | Catherine Chernoff | Backlog Refinement, Product Roadmap  
