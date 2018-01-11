@@ -30,4 +30,4 @@ From 2pm onward on Day 1 we began development of the top three priorities, and b
 
 ## Overview
 
-Openshift applications can successfully connect to WebADE and retrieve users' permissions. It is also possible to complete requests to API endpoints hosted in the WS02 API store for the Document Management System. Other ISSS components such as Client Services should also be possible.
+Openshift applications can successfully connect to WebADE and retrieve users' permissions. It is also possible to complete requests to API endpoints hosted in the WS02 API store for the Document Management System. Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
