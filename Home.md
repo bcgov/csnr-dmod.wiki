@@ -3,23 +3,16 @@
 ## Vision:
 
 > **For** *<Users>* Agile teams  
-> **Who**: *<needs>*  need to understand how to utilize ISSS components from application deployed in the OpenShift Container Platform  
-> **The**: *<product>* Document Management Onboarding Demo (DMOD), as well as the potential creation of an OCP Microservice Template for using DMS and all related onboarding documentation for new agile teams,  
-> **Is a**: *<product category>* Showcase application and a source code repository  
-> **That**: *<product benefit. Reason to buy>* provides time savings, code resuse, and etablishes an architectural pattern that can be reused on any cloud based platform, as well as showcases all the features provided by the DMS API, and the WCC hosting of document repository  
-> **Unlike**: *<the current process where...>* at the current time where each team has to repeadedly investigate feasibility to use DMS and then often select various different interim solutions  
-> **Our product**: *<differentiation or value proposition>* is putting in place a solution that can establish a recommended approach for any team endeavouring to use a software solution to solve their complex requirements for managing documents.  
-
-## Objectives
-
-1. answer the question is it possible for us to connect to the ISSS services from an application deployed in Openshift, and is it recommended. 
-     - Any documentation gaps, will be addressed to improve the experience for future teams  
-2. If the ISSS to OpenShift connection is possible and recommended, then we want to built out a DMOD microservice that can be reused by future development teams who have the requirements for document management
-3. If we are not successful we need to identify what is blocking the solution and take steps to remove any barriers
-4. If required, prepare recommendations for interim solutions to achieve document management requirements for applications running in OpenShift
+> **Who**: *<needs>*  need to understand how to utilize ISSS components from application deployed in the OpenShift Container Platform (OCP) 
+> **The**: *<product>* Document Management Onboarding Demo (DMOD),   
+> **Includes a**: *<product category>* Showcase application, an OCP Microservice Template, and onboarding documentation 
+> **That**: *<product benefit. Reason to buy>* provides time savings, code resuse, and establishes an architectural pattern that can be reused on any cloud based platform, as well as showcases all the features provided by the Document Management System (DMS) API 
+> **Unlike**: *<the current process where...>* the current situation where each team has to repeatedly assess the feasibility of investigating how to use DMS from an application running in OpenShift, and the frequent use of interim solutions  
+> **Our product**: *<differentiation or value proposition>* is putting in place the source code, sample configuration, a showcase of a features, and the instructions for onboarding particularly for teams who do not have expert knowledge of OAuth, WebADE, and the DMS component in ISSS.  By removing the difficult hurdle of onboarding it will allow teams to quickly experiment with DMS to determine how well it can solve their complex requirements for managing documents.  
 
 ## What is DMOD Producing?
 
+- The [[3 day Hackathon]]
 - A showcase application https://dmod.pathfinder.gov.bc.ca  
 - Tracking work through trello: https://trello.com/csnrdmod   
 - Github Repository: https://github.com/bcgov/csnr-dmod  
