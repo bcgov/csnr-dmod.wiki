@@ -1,10 +1,23 @@
-# Objectives
+## Hypothesis
+
+If we get a team together that has expert knowledge on the topic of WebADE and the ISSS Document Management System, and come together in the same room, working on the problem for three solid days, we should be able to achieve the following objectives
+
+## Objectives
 
 1. Answer the questions,  
-     > "is it possible for us to connect to the ISSS services from an application deployed in Openshift", and 
+     > "is it possible for us to connect to the ISSS services from an application deployed in Openshift", and   
      > "is it recommended?" 
-2.  Any documentation gaps, will be addressed to improve the experience for future teams  
-3. If the ISSS to OpenShift connection is possible and recommended, then we want to built out a DMOD microservice that can be reused by future development teams who have the requirements for document management
+2. Identified documentation gaps will be addressed to improve the experience for future teams  
+3. If the ISSS to OpenShift connection is possible and recommended, then make a plan to build out a DMOD microservice that can be reused by future development teams who have the requirements for document management
 4. If we are not successful we need to identify what is blocking the solution and take steps to remove any barriers
 5. If required, prepare recommendations for interim solutions to achieve document management requirements for applications running in OpenShift
 
+## Results
+
+On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish from a technical perspective. We took the list of identified backlog items, e.g. "control the permissions for who can upload a document", and broke down exactly what WebADE requires, and what our OpenShift application would have to do to interact with WebADE.   We all came to a common understanding of how to  
+1. do an siteminder login and get a message back from WebADE containing the permissions that the user has,
+2. take that message and send it from the application running in the browser (on a user's computer), back to the server side application  
+3. have the server side application when sending a request to the Document Management system use that message (the User Token) packaged into an Authorisation Bearer Token which tells the DMS that the DMOD application is allowed to send a user token and make a request for a document  
+4. embed the Authorisation Bearer Token in the calls to the DMS API  
+5. call on DMS to open the Authorisation Bear Token and confirm that DMOD has permission to make the request, then looks at the User Token and confirms that the user has the appropriate role for the request (or action) that was made, and that they have permission to access the document folder that they are requesting a file from
+6. configure the user interface to use the siteminder login method and retrieve the User Token
