@@ -15,11 +15,12 @@ If we get a team together that has expert knowledge on the topic of WebADE and t
 ## Results
 
 On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish from a technical perspective. We took the list of identified backlog items, e.g. "control the permissions for who can upload a document", and broke down exactly what WebADE requires, and what our OpenShift application would have to do to interact with WebADE.   We all came to a common understanding that we needed to  
-1. setup the DMOD application in WebADE with a Client ID for the front end and the back end of the application
-2. identify the necessary roles and permissions users would need to be granted in DMS
-3. create the NRS/DMOD/ folder in WCC and configure it with the roles that can be assigned to users
--. do an siteminder login and get a message back from WebADE containing the permissions that the user has,
--. take that message and send it from the application running in the browser (on a user's computer), back to the server side application  
+
+1. setup the DMOD application in WebADE with a Client ID for the front end and the back end of the application  
+2. identify the necessary roles and permissions users would need to be granted in DMS  
+3. create the NRS/DMOD/ folder in WCC and configure it with the roles that can be assigned to users  
+-. do an siteminder login and get a message back from WebADE containing the permissions that the user has  
+-. take that message and send it from the application running in the browser (on a user's computer), back to the server side application   
 -. have the server side application, when sending a request to the Document Management system, use that message (the User Token) packaged into an Authorisation Bearer Token which tells the DMS that the DMOD application is allowed to send a user token and make a request to perform an action (execute an API call to an API Endpoint)  
 -. embed the Authorisation Bearer Token in the calls to the DMS API  
 -. call on DMS to open the Authorisation Bear Token and confirm that DMOD has permission to make the request, then looks at the User Token and confirms that the user has the appropriate role for the request (or action) that was made, and that they have permission to access the document folder that they are requesting a file from
