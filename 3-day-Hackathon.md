@@ -1,0 +1,8 @@
+# Objectives
+
+1. answer the question is it possible for us to connect to the ISSS services from an application deployed in Openshift, and is it recommended. 
+     - Any documentation gaps, will be addressed to improve the experience for future teams  
+2. If the ISSS to OpenShift connection is possible and recommended, then we want to built out a DMOD microservice that can be reused by future development teams who have the requirements for document management
+3. If we are not successful we need to identify what is blocking the solution and take steps to remove any barriers
+4. If required, prepare recommendations for interim solutions to achieve document management requirements for applications running in OpenShift
+
