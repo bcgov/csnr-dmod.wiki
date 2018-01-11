@@ -19,11 +19,11 @@ On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish f
 1. setup the DMOD application in WebADE with a Client ID for the front end and the back end of the application  
 2. identify the necessary roles and permissions users would need to be granted in DMS  
 3. create the NRS/DMOD/ folder in WCC and configure it with the roles that can be assigned to users  
--. do an siteminder login and get a message back from WebADE containing the permissions that the user has  
--. take that message and send it from the application running in the browser (on a user's computer), back to the server side application   
--. have the server side application, when sending a request to the Document Management system, use that message (the User Token) packaged into an Authorisation Bearer Token which tells the DMS that the DMOD application is allowed to send a user token and make a request to perform an action (execute an API call to an API Endpoint)  
--. embed the Authorisation Bearer Token in the calls to the DMS API  
--. call on DMS to open the Authorisation Bear Token and confirm that DMOD has permission to make the request, then looks at the User Token and confirms that the user has the appropriate role for the request (or action) that was made, and that they have permission to access the document folder that they are requesting a file from
--. configure the user interface to use the siteminder login method and retrieve the User Token
+4. do an siteminder login and get a message back from WebADE containing the permissions that the user has  
+5. take that message and send it from the application running in the browser (on a user's computer), back to the server side application   
+6. have the server side application, when sending a request to the Document Management system, use that message (the User Token) packaged into an Authorisation Bearer Token which tells the DMS that the DMOD application is allowed to send a user token and make a request to perform an action (execute an API call to an API Endpoint)  
+7. embed the Authorisation Bearer Token in the calls to the DMS API  
+8. call on DMS to open the Authorisation Bear Token and confirm that DMOD has permission to make the request, then looks at the User Token and confirms that the user has the appropriate role for the request (or action) that was made, and that they have permission to access the document folder that they are requesting a file from
+9. configure the user interface to use the siteminder login method and retrieve the User Token
 
 From 2pm onward on Day 1 we began development of
