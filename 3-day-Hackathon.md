@@ -48,6 +48,8 @@ From 2pm onward on Day 1 we began development of the top three priorities, and b
 
 ## Overview
   
-> In our 3 day hackathon we have proven that Openshift applications can successfully connect to WebADE and retrieve a users' roles and permissions. We have also proven that it is possible to complete requests to the Document Management System and see the permissions implemented for the designed scope and actions that should be allowed.  The microservice supports IDIR and BCEID users who have been granted the appropriate role.
+> In our 3 day hackathon we have proven that Openshift applications can successfully connect to WebADE and retrieve a users' roles and permissions. We have also successfully completed requests to the Document Management System and seen the permissions implemented for the designed scope and actions that should be allowed. The microservice supports IDIR and BCEID users who have been granted the appropriate role.
+>  
+> Next steps are to produce a re-useable template for other projects to utilize and further improve the documentation.
 >  
 > Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
