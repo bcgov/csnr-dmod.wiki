@@ -44,18 +44,13 @@ On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish f
 9. configure the user interface to use the siteminder login method and retrieve the User Token
 
 From 2pm onward on Day 1 we began development of the top three priorities, and by the end of day three we had completed the majority of the work and started on the rest.
-  
-  
-  
-----------------  
-  
-  
-  
+
+
 ## Overview
   
-In our 3 day hackathon we have proven that Openshift applications can successfully connect to WebADE and retrieve a users' permissions. We have also proven that it is possible to complete requests to the Document Management System and see the permissions implemented for the designed scope and actions that should be allowed.  In theory all BCeID users should be able to be granted a role and connect to DMS as well.  
-  
-Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
+> In our 3 day hackathon we have proven that Openshift applications can successfully connect to WebADE and retrieve a users' permissions. We have also proven that it is possible to complete requests to the Document Management System and see the permissions implemented for the designed scope and actions that should be allowed.  The microservice supports IDIR and BCEID users who have been granted the appropriate role.
+>  
+> Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
   
    
    
