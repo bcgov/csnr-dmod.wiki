@@ -47,4 +47,6 @@ From 2pm onward on Day 1 we began development of the top three priorities, and b
 
 ## Overview
 
-Openshift applications can successfully connect to WebADE and retrieve users' permissions. It is also possible to complete requests to API endpoints hosted in the WS02 API store for the Document Management System. Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
+In our 3 day hackathon we have proven that Openshift applications can successfully connect to WebADE and retrieve a users' permissions. we have also proven that it is possible to complete requests to the Document Management System and see the permissions implemented for the designed scope and actions that should be allowed.  In theory all BCeID users should be able to be granted a role and connect to DMS as well.  
+
+Other [ISSS components](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/NRS+Online+Services+Documentation?) should also be possible.
