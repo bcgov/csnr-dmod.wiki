@@ -8,7 +8,7 @@
 > **Includes a** *<product category>* Showcase application, an OCP Microservice Template, and onboarding documentation  
 > **That** *<product benefit. Reason to buy>* provides time savings, code resuse, and establishes an architectural pattern that can be reused on any cloud based platform, as well as showcases all the features provided by the Document Management System (DMS) API  
 > **Unlike** *<the current process where...>* the current situation where each team has to repeatedly assess the feasibility of investigating how to use DMS from an application running in OpenShift, and the frequent use of interim solutions   
-> **Our product** *<differentiation or value proposition>* is putting in place the source code, sample configuration, a showcase of a features, and the instructions for onboarding particularly for teams who do not have expert knowledge of OAuth, WebADE, and the DMS component in ISSS.  By removing the difficult hurdle of onboarding it will allow teams to quickly experiment with DMS to determine how well it can solve their complex requirements for managing documents.  
+> **Our product** *<differentiation or value proposition>* will provide the source code, sample configuration, a showcase of a features, and the instructions for onboarding particularly for teams who do not have expert knowledge of OAuth, WebADE, and the DMS component in ISSS.  By removing the difficult hurdle of onboarding it will allow teams to quickly experiment with DMS to determine how well it can solve their complex requirements for managing documents.  
 
 ## What is DMOD Producing?
 
