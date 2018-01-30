@@ -53,17 +53,25 @@ The Document Microservices is deployed in OpenShift environment and is only avai
 ### POST /api/documents/folders/{id}/files/content
 * Description: This endpoint uploads a new file into the specified folder.
 * Parameter: file - Multipart Form Data of the file 
-* Response: details of the content is documented in [API Console - Post File](https://i1apistore.nrs.gov.bc.ca/store/apis/info?name=dms-api&version=v1&provider=admin#!/FilesEndpoints/upload)
+* Response: JSON format - details of the file metadata documented in [API Console - Post File](https://i1apistore.nrs.gov.bc.ca/store/apis/info?name=dms-api&version=v1&provider=admin#!/FilesEndpoints/upload)
 
 ### PUT /api/documents/files/{id}/content
-* Description: 
-* Parameter: JSON format containing the following 
-    ```
-    {
-        "expiryDate":"<input date string in the format yyyy/MM/dd HH:mm:ss>",
-        "generalVisibility":"<set to "ExternallyVisible" to have the documents visible to everyone>"
-    }
-    ```
+* Description: This endpoint update the content of the file specified by the file id. 
+* Parameter: file - Multipart Form Data of the file 
+* Response: JSON format - output is the same as the POST /api/documents/folders/{id}/files/content
+
+# Use Cases for the ExampleMeanApp application
+## Displaying files and folders
+* To display files and folders stored in the ROOT application directory, the operation GET /api/documents need to invoked
+* If the generalVisibility of the folder and file is not "ExternallyVisible", the files and folders will only be displayed for users that belong to the DMOD_USER group
+
+## Displaying content of the folders
+* To display the content of the folder, the operation GET /api/documents/folders/{id} where id is the folder id need to be invoked
+
+## Publishing files
+* To make the file visible for the rest of the users, the operation PUT /api/documents/files/{id} with parameter generalVisibility set to ExternallyVisible need to be invoked
+
+ 
 
 
 
