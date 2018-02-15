@@ -1,9 +1,41 @@
 # Description
-The Document Microservices provide an API that bridges applications developed in the OpenShift environment to the NRS Document Management Services.  The NRS Document Management Services API specification can be viewed at [NRS API Store](https://i1apistore.nrs.gov.bc.ca/store/apis/info?name=dms-api&version=v1&provider=admin).
+The Document Microservice provide an API that bridges applications developed in the OpenShift environment to the NRS Document Management System (DMS).  The NRS Document Management System API specification can be viewed at [NRS API Store](https://i1apistore.nrs.gov.bc.ca/store/apis/info?name=dms-api&version=v1&provider=admin).
 
-The Document Microservices are deployed in the OpenShift environment and areonly available to be accessed locally by applications hosted in the same OpenShift Environment.
+The Document Microservice is deployed in the OpenShift environment and is only available to be accessed locally by applications hosted in the same OpenShift Environment.
 
-# Document Microservices Endpoints
+# Onboarding Requirements
+In order to reuse the the document-service for other applications, the following process needs to take place. 
+
+1. Environment Variables
+   The document-service requires runtime environment variables in order to be work properly. Some of the environment variable are dependent upon the WebADE settings and WCC folder configuration in the next steps.
+    * APPLICATION_ACRONYM - the application acronym (e.g DMOD). This is used to identify the service accounts and folder structure for the applications.
+    * APPLICATION_ROOT_DIRECTORY - the root directory (e.g NRS). Given NRS for the root directory and DMOD for the application acronym. The folder structure in DMS will be /NRS/DMOD. All the folders and files created for the application will be under this directory.
+    * DMS_DEFAULT_DOCUMENT_VISIBILITY - this is the visibility settings that will be set for the folders and files created for the application. E.g (InternalStaff - when set to InternalStaff, the document is not available publicly until it is set to ExternallyVisible)
+    * DMS_DEFAULT_OCIO_CLASSIFICATION - the default OCIO classification of the document when files and folders are initially created
+    * ISSS_SERVER - the server url of the ISSS server
+    * DMS_SERVICE_URI_PATH - the path of the DMS service relative to the ISSS_SERVER
+    * OAUTH_ACCESS_TOKEN_URI_PATH - the path of the OAuth access token relative to the ISSS_SERVER
+    * OAUTH_AUTHORIZATION_URI_PATH - the path of the OAuth Authorization URI relative to the ISSS_SERVER
+    * SERVICE_CLIENT_ID - the service client id that is used for the public users. The account must be in the format <APPLICATION_ACRONYM>_CLIENT.
+    * SERVICE_CLIENT_SECRET - the secret or password for the service client id
+
+2. WebADE Setup
+    WebADE is used by DMS API, to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
+
+    WebADE account set-up can be done either using a SQL script or a JSON configuration. The new method is through JSON configuration. The JSON configuration need to be build in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
+
+    Service Accounts - document service uses two accounts:
+    * <APPLICATION_ACRONYM>_CLIENT - This account is assigned with refresh_token, client_credentials and authorization_code OAuth grants. This is the service account that is used by document-service to read documents and folders in DMS on behalf of the public users.
+    * <APPLICATION_ACRONYM>_UI - It is set assigned an implicit OAuth grant. This service account is used when redirecting users into the WebADE login screen. IDIR users need to be assigned an <APPLICATION_ACRONYM>_USER profile in order to have read and write access to the folders for the application.
+
+    Actions:
+    * UPDATE_FILES - action to update folders and files inside the application directory. This will be used in setting up application folders in WCC.
+    * READ_FILES - action to read folders and files inside the application directory.
+
+3. Setup Folder Access in WCC
+    The application folder which follows the folder directory structure of /<APPLICATION_ROOT_DIRECTORY>/<APPLICATION_ACRONYM> need to be assigned to the <APPLICATION_ACRONYM>.READ_FILES and <APPLICATION_ACRONYM>.UPDATE_FILES actions. This process should be requested by creating an RFD subtask in the NRS JIRA ticket system.
+
+# Document Microservice Endpoints
 ### GET /api/documents
 * Description: This endpoint returns the contents, files, folders of the ROOT directory of the Application.  This wraps the /folders/{folderID/browse operation of the NRS Document Management system.
 * Parameter: NONE
