@@ -37,7 +37,7 @@
 
 ## Information for Developers
 * GitHub Readme: [(README.md)](https://github.com/bcgov/csnr-dmod/blob/master/README.md)
-* [Document Microservices](https://github.com/bcgov/csnr-dmod/wiki/Document-Microservices) - API Documentation  
+* [Document Microservice](https://github.com/bcgov/csnr-dmod/wiki/Document-Microservice) - API Documentation  
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack]  (https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))   
 * [Specifications for Testing](https://github.com/bcgov/csnr-dmod/tree/master/specifications): Behaviour Driven Design  
 * [Application Health Check](http://dmod.gov.bc.ca/health/)    
