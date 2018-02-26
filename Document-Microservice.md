@@ -7,7 +7,8 @@ The Document Microservice is deployed in the OpenShift environment and is only a
 In order to reuse the the document-service for other applications, the following process needs to take place. 
 
 1. Environment Variables
-   The document-service requires runtime environment variables in order to be work properly. Some of the environment variable are dependent upon the WebADE settings and WCC folder configuration in the next steps.
+   
+    The document-service requires runtime environment variables in order to be work properly. Some of the environment variable are dependent upon the WebADE settings and WCC folder configuration in the next steps.
     * APPLICATION_ACRONYM - the application acronym (e.g DMOD). This is used to identify the service accounts and folder structure for the applications.
     * APPLICATION_ROOT_DIRECTORY - the root directory (e.g NRS). Given NRS for the root directory and DMOD for the application acronym. The folder structure in DMS will be /NRS/DMOD. All the folders and files created for the application will be under this directory.
     * DMS_DEFAULT_DOCUMENT_VISIBILITY - this is the visibility settings that will be set for the folders and files created for the application. E.g (InternalStaff - when set to InternalStaff, the document is not available publicly until it is set to ExternallyVisible)
@@ -20,6 +21,7 @@ In order to reuse the the document-service for other applications, the following
     * SERVICE_CLIENT_SECRET - the secret or password for the service client id
 
 2. WebADE Setup
+    
     WebADE is used by DMS API, to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
 
     WebADE account set-up can be done either using a SQL script or a JSON configuration. The new method is through JSON configuration. The JSON configuration need to be build in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
@@ -33,6 +35,7 @@ In order to reuse the the document-service for other applications, the following
     * READ_FILES - action to read folders and files inside the application directory.
 
 3. Setup Folder Access in WCC
+    
     The application folder which follows the folder directory structure of /<APPLICATION_ROOT_DIRECTORY>/<APPLICATION_ACRONYM> need to be assigned to the <APPLICATION_ACRONYM>.READ_FILES and <APPLICATION_ACRONYM>.UPDATE_FILES actions. This process should be requested by creating an RFD subtask in the NRS JIRA ticket system.
 
 # Document Microservice Endpoints
