@@ -3,6 +3,9 @@ The Document Microservice provide an API that bridges applications developed in 
 
 The Document Microservice is deployed in the OpenShift environment and is only available to be accessed locally by applications hosted in the same OpenShift Environment.
 
+# Architecture Overview
+![](https://github.com/bcgov/csnr-dmod/blob/master/images/DocumentMicroserviceArchitectureOverview.png)
+
 # How To Reuse
 An [Openshift template](https://github.com/bcgov/csnr-dmod/blob/master/Openshift/templates/document-microservice-template.json) has been created so it will be reusable for other openshift applications that need to use the Document Management System.  The following are required to be setup prior to using the template in order for the document services to function properly.
 
