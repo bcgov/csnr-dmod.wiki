@@ -20,7 +20,7 @@
 ## Development Documentation
 - Simultaneous Use of [[Stash and Github]]  
 - Configuration of [json file](https://apps.nrs.gov.bc.ca/int/stash/projects/DMOD/repos/dmod-webade-cfg/browse/src/main/resources/applicationConfiguration.json?at=refs%2Fheads%2Ffeature%2F1.0.0) 
-     - Create two [[webade client ids]], one for the DMOD User Interface and one the DMOD DMS API  
+     - Create two [webade client ids](https://github.com/bcgov/csnr-dmod/wiki/Document-Microservice#pre-requisites), one for the DMOD User Interface and one the DMOD DMS API  
      - Create the [Jenkins credentials](https://apps.nrs.gov.bc.ca/int/confluence/display/CSF/Passwords%2C+Webade+Preferences%2C+Jenkins%2C+and+the+SDK#Passwords,WebadePreferences,Jenkins,andtheSDK-JenkinsCredentials) which contains the usernames and passwords of the JSON file configuration.  
 - [Setup Jenkins](https://apps.nrs.gov.bc.ca/int/confluence/display/CSF/Jenkins+Setup) for application deployment <https://apps.nrs.gov.bc.ca/int/jenkins>   
 - [[Configure WCC]] (Web Centre Content, by Oracle) to setup location to store documents, used by DMS through the DMS API  
