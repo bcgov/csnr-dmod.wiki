@@ -1,5 +1,3 @@
-## Team Members
-
 | Roles | Name | Contribution |
 | --- | --- | --- |
 |**Product Owner** | Matthew Hall | [Vision](https://github.com/bcgov/csnr-dmod/wiki), [Backlog](https://trello.com/b/AAAT5cEq/document-management-prototype), and [Project Documentation](https://github.com/bcgov/csnr-dmod/wiki)|     
