@@ -5,21 +5,21 @@
 * to create a repeatable, reliable and incrementally improving process for taking software from concept to customer
 * to enable a constant flow of changes into production via an automated software production line
 
-# TFRS Pipeline Implementation
+# Pipeline Implementation
 ## Stages
 ### Unit Test
-TFRS Unit Test is the first stage in the pipeline. It includes the isolated tests for Python Api code and runs in a Python pod managed by Kubernetes. When runs the unit tests, a code coverage report is created as well. The report shows how many percentages of the code are covered by the unit test cases. The number is about 91% at the moment of updating this wiki which is quite high.
+Unit Test is the first stage in the pipeline. It includes the isolated tests for backend code and runs in a pod managed by Kubernetes. When runs the unit tests, a code coverage report is created as well. The report shows how many percentages of the code are covered by the unit test cases.
 ### Quality Check
-Sonarqube is used by Quality Check stage to give TFRS ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc. The up-to-date quality check information is here http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/
+Sonarqube is used by Quality Check stage to give ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc. 
 ### Security Vulnerabilities Test
 The OWASP Zed Attack Proxy (ZAP) automatically finds security vulnerabilities in web applications and a Zap report is created in Jenkins after the scan completes.
 
 ### Build
-At this stage, the TFRS build process is triggered to checkout the application source code from GitHub to the base Openshift Python and starts to build the TFRS application image. The image is then put to TFRS image stream to be used by dev, test and prod environment.
+At this stage, the build process is triggered to checkout the application source code from GitHub to the base Openshift Python and starts to build the application image. The image is then put to image stream to be used by dev, test and prod environment.
 ### Deploy to Dev
 The Dev deployment process is triggered at this stage. The application is deployed on Dev environment according to the deployment config.
 ### Functional Test on Dev
-This is an integration test stage, a set of predefined functional test cases are run to validation the application deployed on Dev environment. All the functions such as Authentication, Authorization, user/role management and all TFRS business functions are validated during this test. A report is generated and put in Jenkins to show the results of the testing. All functional tests have to pass in order to proceed to next stage.
+This is an integration test stage, a set of predefined functional test cases are run to validation the application deployed on Dev environment. All the functions such as Authentication, Authorization, user/role management and all business functions are validated during this test. A report is generated and put in Jenkins to show the results of the testing. All functional tests have to pass in order to proceed to next stage.
 ### Deploy to Test
 Once all above stages pass, the application is deployed on Test environment.
 ### Deploy to Prod
@@ -39,9 +39,6 @@ The last stage deploys the application on Prod environment.
 * checking compliance with Privacy Impact
 * verifying completion of Data Classification
 * verifying generation of schema documentation 
-
-# Initializing data
-* [Development Phase: Loading the initial TFRS users](https://github.com/bcgov/tfrs/wiki/Development-Phase:-Loading-the-initial-TFRS-users)
 
 # DMOD links:
 * Dev DMOD application URL  http://dmod.pathfinder.gov.bc.ca
