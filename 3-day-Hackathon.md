@@ -12,23 +12,6 @@ If we get a team together that has expert knowledge on the topic of WebADE and t
 4. If we are not successful we need to identify what is blocking the solution and take steps to remove any barriers
 5. If required, prepare recommendations for interim solutions to achieve document management requirements for applications running in OpenShift
 
-## Team Members
-
-| Roles | Name | Contribution |
-| --- | --- | --- |
-|**Product Owner** | Matthew Hall | [Vision](https://github.com/bcgov/csnr-dmod/wiki), [Backlog](https://trello.com/b/AAAT5cEq/document-management-prototype), and [Project Documentation](https://github.com/bcgov/csnr-dmod/wiki)|     
-|**Scrum Master** | Ashley Dhillon | Definition of Done, Design Principle, Facilitation |  
-|**Agile Leader** | Catherine Chernoff | Backlog Refinement, Product Roadmap |  
-|**Subject Matter Experts** | Chris Boreen | WebADE knowledge transfer, JSON and DB Script templates |  
-|  | Clecio Varjao | Access to tools, deployment configuration, pull request review |  
-|  | Andrew Faulkner | Architectural direction, NRSOS ISSS knowledge transfer |  
-|  | Mike Lytwynuk |  Confluence documentation, eService requirements |
-|**Developers** | George Walker | Developer knowledge transfer |  
-|  | Mitozcelle Venezuela | DMOD Backend develop of Roles and Permissions in the microservice |  
-|  | Mark Lise | Code Cleanup, DMOD UI implementation for utilization of API |  
-|  | Roland Stens |  Functional Testing Framework |  
-|  | Kuan Fan | Pipeline, Deployment Configuration |   
-
 ## Results
 
 On Day 1 we spent from 9am to 2pm discussing what we were trying to accomplish from a technical perspective. We took the list of identified backlog items, e.g. "control the permissions for who can upload a document", and broke down exactly what WebADE requires, and what our OpenShift application would have to do to interact with WebADE.   We all came to a common understanding that we needed to  
