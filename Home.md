@@ -25,8 +25,8 @@
 - [Setup Jenkins](https://apps.nrs.gov.bc.ca/int/confluence/display/CSF/Jenkins+Setup) for application deployment <https://apps.nrs.gov.bc.ca/int/jenkins>   
 - [[Configure WCC]] (Web Centre Content, by Oracle) to setup location to store documents, used by DMS through the DMS API  
 - Utilizing [Jason Web Token (JWT)](https://jwt.io/introduction/) to get a user token from Siteminder/WebADE  
-- Sending the User Token to the server side app to be utilised for [[granting roles and permissions]] in that browsing session  
-- Create a [[bearer authorisation]] to use when performing actions in DMS  
+- Sending the User Token to the server side app to be utilised for [[granting roles and permissions]] in that browsing session
+- [NRPP Rest Services](https://apps.nrs.gov.bc.ca/int/confluence/display/DO/Consuming+NRPP+REST+Services) such as DMS requires bearer authorization   
 - [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/Natural+Resource+Online+Services+Documentation)  
 - [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056095)  
 
