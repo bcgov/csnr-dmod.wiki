@@ -43,7 +43,7 @@ The last stage deploys the application on Prod environment.
 # Initializing data
 * [Development Phase: Loading the initial TFRS users](https://github.com/bcgov/tfrs/wiki/Development-Phase:-Loading-the-initial-TFRS-users)
 
-# TFRS links:
+# DMOD links:
 * Dev DMOD application URL  http://dmod.pathfinder.gov.bc.ca
 * Dev DMOD Backend Api Specification URL  eg. <http://api-bypass-mem-tfrs-dev.pathfinder.gov.bc.ca/api/doc>
 * Dev SchemaSpy URL  eg. <http://schema-spy-mem-tfrs-dev.pathfinder.gov.bc.ca >
