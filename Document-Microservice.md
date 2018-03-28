@@ -10,7 +10,7 @@ The Document Microservice is deployed in the OpenShift environment and is only a
 An [Openshift template](https://github.com/bcgov/csnr-dmod/blob/master/Openshift/templates/document-microservice-template.json) has been created so it will be reusable for other openshift applications that need to use the Document Management System.  The following are required to be setup prior to using the template in order for the document services to function properly.
 
 ## Pre-requisites
-1. WebADE Setup
+### 1. WebADE Setup
     
     WebADE is used by DMS API to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
 
@@ -24,7 +24,7 @@ An [Openshift template](https://github.com/bcgov/csnr-dmod/blob/master/Openshift
     * UPDATE_FILES - action to update folders and files inside the application directory. This will be used in setting up application folders in WCC.
     * READ_FILES - action to read folders and files inside the application directory.
 
-2. Setup Folder Access in WCC
+### 2. Setup Folder Access in WCC
     
     The application folder which follows the folder directory structure of /<APPLICATION_ROOT_DIRECTORY>/<APPLICATION_ACRONYM> needs to be assigned to the <APPLICATION_ACRONYM>.READ_FILES and <APPLICATION_ACRONYM>.UPDATE_FILES actions. This process should be requested by creating an RFD subtask in the NRS JIRA ticket system.
 
