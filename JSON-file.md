@@ -22,7 +22,7 @@ When developing for DMOD the following are the sections in the JSON file that we
         }
     ]
 ```
-* roles - groups the actions available to specific user in the application. In the case of DMOD, the DMOD_USER role is allowed to perform UPDATE to files and the DMOD_VIEWER role is allowed to READ_FILES.
+* roles - groups the actions available to specific user in the application. In the case of DMOD, the DMOD_USER role is allowed to perform UPDATE_FILES to files and the DMOD_VIEWER role is allowed to READ_FILES.
 ```
 "roles": [
         {
