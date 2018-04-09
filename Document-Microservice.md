@@ -12,21 +12,24 @@ An [Openshift template](https://github.com/bcgov/csnr-dmod/blob/master/Openshift
 ## Pre-requisites
 ### 1. WebADE Setup
     
-    WebADE is used by DMS API to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
+WebADE is used by DMS API to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
 
-    WebADE account set-up can be done either using a SQL script or a JSON configuration. The new method is through JSON configuration. The JSON configuration needs to be built in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
+WebADE account set-up can be done either using a SQL script or a JSON configuration. The new method is through JSON configuration. The JSON configuration needs to be built in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
 
-    Service Accounts - document service uses two accounts:
-    * <APPLICATION_ACRONYM>_CLIENT - This account is assigned with refresh_token, client_credentials and authorization_code OAuth grants. This is the service account that is used by document-service to read documents and folders in DMS on behalf of the public users.
-    * <APPLICATION_ACRONYM>_UI - This is assigned an implicit OAuth grant. This service account is used when redirecting users into the WebADE login screen. IDIR users need to be assigned an <APPLICATION_ACRONYM>_USER profile in order to have read and write access to the folders for the application.
+Service Accounts - document service uses two accounts:
 
-    Actions:
-    * UPDATE_FILES - action to update folders and files inside the application directory. This will be used in setting up application folders in WCC.
-    * READ_FILES - action to read folders and files inside the application directory.
+* <APPLICATION_ACRONYM>_CLIENT - This account is assigned with refresh_token, client_credentials and authorization_code OAuth grants. This is the service account that is used by document-service to read documents and folders in DMS on behalf of the public users.
+
+* <APPLICATION_ACRONYM>_UI - This is assigned an implicit OAuth grant. This service account is used when redirecting users into the WebADE login screen. IDIR users need to be assigned an <APPLICATION_ACRONYM>_USER profile in order to have read and write access to the folders for the application.
+
+Actions:
+
+* UPDATE_FILES - action to update folders and files inside the application directory. This will be used in setting up application folders in WCC.
+* READ_FILES - action to read folders and files inside the application directory.
 
 ### 2. Setup Folder Access in WCC
     
-    The application folder which follows the folder directory structure of /<APPLICATION_ROOT_DIRECTORY>/<APPLICATION_ACRONYM> needs to be assigned to the <APPLICATION_ACRONYM>.READ_FILES and <APPLICATION_ACRONYM>.UPDATE_FILES actions. This process should be requested by creating an RFD subtask in the NRS JIRA ticket system.
+The application folder which follows the folder directory structure of /<APPLICATION_ROOT_DIRECTORY>/<APPLICATION_ACRONYM> needs to be assigned to the <APPLICATION_ACRONYM>.READ_FILES and <APPLICATION_ACRONYM>.UPDATE_FILES actions. This process should be requested by creating an RFD subtask in the NRS JIRA ticket system.
 
 ## Environment Variables
 The Document Microservice Template requires runtime variables to be configured inorder to function properly and to customise for the application that uses it.
