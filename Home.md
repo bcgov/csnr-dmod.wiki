@@ -22,7 +22,7 @@
      - Stash is used to store WebADE configuration 
 - Configuration of [[JSON file]]
      - Create two [webade client ids](https://github.com/bcgov/csnr-dmod/wiki/Document-Microservice#1-webade-setup), one for the DMOD User Interface and one the DMOD DMS API  
-     - Create the [[Jenkins credentials]] which contains the usernames and passwords of the JSON file configuration.  
+     - Create the [[Jenkins Credentials]] which contains the usernames and passwords of the JSON file configuration.  
 - [Setup Jenkins](https://apps.nrs.gov.bc.ca/int/confluence/display/CSF/Jenkins+Setup) for application deployment <https://apps.nrs.gov.bc.ca/int/jenkins>   
 - [[Configure WCC]] (Web Centre Content, by Oracle) to setup location to store documents, used by DMS through the DMS API  
 - Utilizing [Jason Web Token (JWT)](https://jwt.io/introduction/) to get a user token from Siteminder/WebADE  
