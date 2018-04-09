@@ -7,7 +7,7 @@ Take note that WCC configuration is dependent upon the WebADE being setup. The W
 
 The following are the configuration changes required in WCC:
 
-1. Add <APPLICATION_ACRONYM> (e.g DMOD) roles to the "ExternalRolesView". 
+1. Add <APPLICATION_ACRONYM> (e.g DMOD) actions to the "ExternalRolesView". 
 There should be a read-only access and a read-write access. The following are the actions used for the DMOD application.
 * <APPLICATION_ACRONYM>.READ_FILES - read-only access  
 * <APPLICATION_ACRONYM>.UPDATE_FILES - read-write access
