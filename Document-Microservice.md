@@ -14,7 +14,7 @@ An [Openshift template](https://github.com/bcgov/csnr-dmod/blob/master/Openshift
     
 WebADE is used by DMS API to secure access to the API endpoints, folders and files using OAuth2. Refer to [WebADE Documentation](http://www.webade.org/index.html) for more details.
 
-WebADE account set-up can be done either using a SQL script or a JSON configuration. The new method is through JSON configuration. The JSON configuration needs to be built in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
+WebADE account set-up can be done either using a SQL script or a [JSON configuration](https://github.com/bcgov/csnr-dmod/wiki/JSON-file). The new method is through JSON configuration. The JSON configuration needs to be built in the ISSS Jenkins build server. An example configuration is available in the DMOD project in Bitbucket of the NRS repository server.
 
 Service Accounts - document service uses two accounts:
 
