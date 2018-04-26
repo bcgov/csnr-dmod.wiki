@@ -36,7 +36,7 @@ The Document Microservice Template requires runtime variables to be configured i
 
 * APPLICATION_ACRONYM - the application acronym (e.g DMOD). This is used to identify the service accounts and folder structure for the applications.
 * APPLICATION_ROOT_DIRECTORY - the root directory (e.g NRS). Given NRS for the root directory and DMOD for the application acronym. The folder structure in DMS will be /NRS/DMOD. All the folders and files created for the application will be under this directory.
-* DMS_DEFAULT_DOCUMENT_VISIBILITY - this is the visibility settings that will be set for the folders and files created for the application. E.g (InternalStaff - when set to InternalOnly, the document is not available publicly until it is set to ExternallyVisible)
+* DMS_DEFAULT_DOCUMENT_VISIBILITY - this is the visibility settings that will be set for the folders and files created for the application. E.g (InternalOnly - when set to InternalOnly, the document is not available publicly until it is set to ExternallyVisible)
 * DMS_DEFAULT_OCIO_CLASSIFICATION - the default OCIO classification of the document when files and folders are initially created
 * ISSS_SERVER - the server url of the ISSS server
 * DMS_SERVICE_URI_PATH - the path of the DMS service relative to the ISSS_SERVER
