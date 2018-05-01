@@ -30,6 +30,8 @@
 - [NRPP Rest Services](https://apps.nrs.gov.bc.ca/int/confluence/display/DO/Consuming+NRPP+REST+Services) such as DMS requires bearer authorization   
 - [ISSS NRSOS Documentation on Confluence](https://apps.nrs.gov.bc.ca/int/confluence/display/NRSOSdocs/Natural+Resource+Online+Services+Documentation)  
 - [Document Management Services - Business Scenarios](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=18056095)  
+- [NRSOS - Document Management - Technical Guide](https://apps.nrs.gov.bc.ca/int/confluence/pages/viewpage.action?pageId=14909756)
+- [Common Software Framework, NRS Document Management Service - Home](https://apps.nrs.gov.bc.ca/int/confluence/display/CSF/NRS+Document+Management+Service+Home)
 
 ## How can I collaborate with the team?  
 
