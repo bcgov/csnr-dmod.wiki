@@ -13,7 +13,7 @@
 ## What is DMOD Producing?
 
 - The [[3 day Hackathon]]
-- A showcase application https://dmod.pathfinder.gov.bc.ca  
+- A showcase application http://dmod.pathfinder.gov.bc.ca  
 - Tracking work through trello: https://trello.com/csnrdmod   
 - Github Repository: https://github.com/bcgov/csnr-dmod  
 
