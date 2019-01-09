@@ -14,7 +14,7 @@
 
 - The [[3 day Hackathon]]
 - A showcase application http://dmod.pathfinder.gov.bc.ca  
-- Tracking work through trello: https://trello.com/csnrdmod   
+- Tracking work through trello: https://trello.com/b/AAAT5cEq/document-management-onboarding-demo  
 - Github Repository: https://github.com/bcgov/csnr-dmod  
 
 ## Development Documentation
